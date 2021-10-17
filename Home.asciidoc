@@ -1,0 +1,10 @@
+arquitectura de solución de proyectos de analítica descriptiva 1.0.
+
+
+dentro de la arquitectura se pueden identificar los siguientes componentes:
+
+1. un area de staging donde traeremos los datos de las diferentes fuentes.
+2. ELT extraccion carga y transformacion, extraeremos los datos al area de astage luego haremos la carga y la transformacion de los datos para llevarlos al datawarehouse.
+3.teniendo los datos cargados en la bodega de datos podremos generar los diferentes cubos para luego poder visualizar los datos en alguna herramienta de visualizacion.
+
+NOTA:No pude colocar la imagen!!!!! no la pude subir no se como se hace 
